@@ -1,5 +1,38 @@
 [
   {
+    "id": "story-cheese-2026-04",
+    "who": "duck",
+    "createdAt": "2026-12-02T09:08:43-06:00",
+    "text": "The Municipal Cheese Response Subcommittee has been established.\n\nMembers must complete Form C-41: Declaration of Dairy Interests.\n\nLactose intolerance does not constitute an exemption.\n\n#OfficialBusiness",
+    "replies": [],
+    "likes": 0,
+    "rechirps": 0,
+    "storyId": "cheese",
+    "storyPublishedOn": "2026-12-02"
+  },
+  {
+    "id": "story-chateau-2026-02",
+    "who": "chateau",
+    "createdAt": "2026-12-02T09:08:43-06:00",
+    "text": "Our Pinot Noir, Plausible Deniability, pairs beautifully with candlelight, good company, and the occasional carefully worded statement.\n\nSome things are best left unsaid.\n\n#PlausibleDeniability #EstateWines",
+    "replies": [],
+    "likes": 0,
+    "rechirps": 0,
+    "storyId": "chateau",
+    "storyPublishedOn": "2026-12-02"
+  },
+  {
+    "id": "story-cecil-2026-04",
+    "who": "cecil",
+    "createdAt": "2026-12-02T09:08:43-06:00",
+    "text": "I am not dramatic.\n\nI am appropriately responsive to the incompetence surrounding me.\n\nThere is a difference.\n\n#Clarification",
+    "replies": [],
+    "likes": 0,
+    "rechirps": 0,
+    "storyId": "cecil",
+    "storyPublishedOn": "2026-12-02"
+  },
+  {
     "id": "story-party-2026-04",
     "who": "milo",
     "createdAt": "2026-12-01T02:34:16-06:00",
