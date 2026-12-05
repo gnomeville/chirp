@@ -1,5 +1,38 @@
 [
   {
+    "id": "story-tony-2026-04",
+    "who": "tony",
+    "createdAt": "2026-12-04T18:59:49-06:00",
+    "text": "They say you can't buy class.\n\nFortunately, you can buy dinner and listen to me sing.\n\nBack at Nonna's this weekend, ladies and gentlemen.\n\nTips appreciated. Unmarked bills preferred.\n\n#WeekendCrooner",
+    "replies": [],
+    "likes": 0,
+    "rechirps": 0,
+    "storyId": "tony",
+    "storyPublishedOn": "2026-12-04"
+  },
+  {
+    "id": "story-party-2026-05",
+    "who": "duck",
+    "createdAt": "2026-12-04T18:59:49-06:00",
+    "text": "NOTICE OF VIOLATION:\n\nUnauthorized celebration.\nUnlicensed distribution of goop.\nFailure to obtain Form P-17 (Festive Disturbance).\n\nRespondent has attempted to eat the notice.\n\n#MunicipalCompliance",
+    "replies": [],
+    "likes": 0,
+    "rechirps": 0,
+    "storyId": "party",
+    "storyPublishedOn": "2026-12-04"
+  },
+  {
+    "id": "story-feud-2026-04",
+    "who": "lucy",
+    "createdAt": "2026-12-04T18:59:49-06:00",
+    "text": "My hair rollers have more press coverage than some people's entire careers.\n\n#NoComment",
+    "replies": [],
+    "likes": 0,
+    "rechirps": 0,
+    "storyId": "feud",
+    "storyPublishedOn": "2026-12-04"
+  },
+  {
     "id": "story-cheese-2026-04",
     "who": "duck",
     "createdAt": "2026-12-02T09:08:43-06:00",
